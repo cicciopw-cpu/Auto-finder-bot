@@ -2615,20 +2615,44 @@
       "priority": "SCARTA",
       "score": 40,
       "first_seen": "11/11/2026 12:52"
+    },
+    "517f98f0af4bb8b9351abf0ac8c5936d4d3fcd6b44fc4c6b7d51eaeb9c218258": {
+      "title": "Citroën Automatico",
+      "url": "https://www.autoscout24.it/lst/citroen/tr_automatico",
+      "source": "AutoScout24 - automatiche 2024+ 5-9k",
+      "priority": "SCARTA",
+      "score": 20,
+      "first_seen": "09/12/2026 17:04"
+    },
+    "0c17764eab2fbbd5625546560b18abbb4b9be925be6fb7a59cc3a58c338c5075": {
+      "title": "Fiat Automatico",
+      "url": "https://www.autoscout24.it/lst/fiat/tr_automatico",
+      "source": "AutoScout24 - automatiche 2024+ 5-9k",
+      "priority": "SCARTA",
+      "score": 20,
+      "first_seen": "09/12/2026 17:04"
+    },
+    "10a714cad06f3ad3df4709191e84042c69542f8bcd04ff52baebf599165d9ddb": {
+      "title": "Smart Automatico",
+      "url": "https://www.autoscout24.it/lst/smart/tr_automatico",
+      "source": "AutoScout24 - automatiche 2024+ 5-9k",
+      "priority": "SCARTA",
+      "score": 20,
+      "first_seen": "09/12/2026 17:04"
     }
   },
   "_source_stats": [
     {
       "name": "AutoScout24 - automatiche 2024+ 5-9k",
       "url": "https://www.autoscout24.it/lst?atype=C&cy=I&fregfrom=2024&gear=A&pricefrom=5000&priceto=9000&sort=age&desc=1",
-      "last_checked": "09/12/2026 04:15",
+      "last_checked": "09/12/2026 17:04",
       "final_url": "https://www.autoscout24.it/lst?atype=C&cy=I&fregfrom=2024&gear=A&pricefrom=5000&priceto=9000&sort=age&desc=1",
-      "html_length": 721997,
-      "items_found": 13
+      "html_length": 744818,
+      "items_found": 16
     }
   ],
   "_source_errors": [],
-  "_last_check": "09/12/2026 04:15",
+  "_last_check": "09/12/2026 17:04",
   "_last_check_day": "2026-12-09",
   "_telegram_command_error": "",
   "_telegram_update_offset": 235114841,
