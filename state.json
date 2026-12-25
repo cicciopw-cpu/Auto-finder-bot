@@ -2645,15 +2645,15 @@
     {
       "name": "AutoScout24 - automatiche 2024+ 5-9k",
       "url": "https://www.autoscout24.it/lst?atype=C&cy=I&fregfrom=2024&gear=A&pricefrom=5000&priceto=9000&sort=age&desc=1",
-      "last_checked": "25/12/2026 19:30",
+      "last_checked": "26/12/2026 00:09",
       "final_url": "https://www.autoscout24.it/lst?atype=C&cy=I&fregfrom=2024&gear=A&pricefrom=5000&priceto=9000&sort=age&desc=1",
-      "html_length": 761828,
+      "html_length": 760910,
       "items_found": 16
     }
   ],
   "_source_errors": [],
-  "_last_check": "25/12/2026 19:30",
-  "_last_check_day": "2026-12-25",
+  "_last_check": "26/12/2026 00:09",
+  "_last_check_day": "2026-12-26",
   "_telegram_command_error": "",
   "_telegram_update_offset": 235114842,
   "_recent_matches": [
